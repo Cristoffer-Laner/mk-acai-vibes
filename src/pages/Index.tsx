@@ -184,28 +184,30 @@ const Index = () => {
           </div>
 
           {/* Toppings Section */}
-          <div className="relative">
-            <div
-              className="rounded-2xl overflow-hidden mb-8 h-64 bg-cover bg-center"
-              style={{
-                backgroundImage: `url(${toppingsBanner})`,
-              }}
-            >
-              <div className="absolute inset-0 bg-primary/60 flex items-center justify-center">
+          <div className="space-y-8">
+            <div className="relative rounded-2xl overflow-hidden h-64">
+              <img
+                src={toppingsBanner}
+                alt="Acompanhamentos"
+                className="w-full h-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-b from-primary/70 to-primary/90 flex items-center justify-center">
                 <h3 className="text-3xl md:text-4xl font-bold text-white">
                   Acompanhamentos
                 </h3>
               </div>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3">
               {toppings.map((topping, index) => (
                 <div
                   key={index}
-                  className="bg-card p-4 rounded-lg text-center border border-border hover:border-primary transition-colors animate-scale-in"
-                  style={{ animationDelay: `${index * 0.05}s` }}
+                  className="bg-card p-4 rounded-xl text-center border-2 border-border hover:border-primary hover:shadow-md transition-all transform hover:scale-105 animate-scale-in"
+                  style={{ animationDelay: `${index * 0.03}s` }}
                 >
-                  <p className="text-card-foreground font-medium">{topping}</p>
+                  <p className="text-card-foreground font-medium text-sm">
+                    {topping}
+                  </p>
                 </div>
               ))}
             </div>
