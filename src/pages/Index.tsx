@@ -3,8 +3,9 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Navbar from "@/components/Navbar";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import heroImage from "@/assets/hero-acai.jpg";
-import acaiSizes from "@/assets/acai-sizes.jpg";
+import heroImage from "@/assets/hero-acai-new.jpg";
+import acaiSizes from "@/assets/acai-variety.jpg";
+import acaiTexture from "@/assets/acai-texture.jpg";
 import toppingsBanner from "@/assets/toppings-banner.jpg";
 
 const Index = () => {
@@ -85,20 +86,31 @@ const Index = () => {
 
         {/* Content */}
         <div className="relative z-10 container mx-auto px-4 text-center animate-fade-in">
+          <div className="inline-block mb-4 px-6 py-2 bg-white/10 backdrop-blur-sm rounded-full border border-white/20">
+            <p className="text-white font-semibold text-sm">🏆 Melhor Açaí de Pelotas</p>
+          </div>
           <h1 className="text-5xl md:text-7xl font-bold mb-6 text-white">
-            MK Açaíteria
+            MK Açaíteria Pelotas
           </h1>
-          <p className="text-xl md:text-2xl mb-8 text-white/90 max-w-2xl mx-auto">
-            O melhor açaí da região, feito com amor e ingredientes de qualidade
+          <p className="text-xl md:text-2xl mb-4 text-white/90 max-w-2xl mx-auto">
+            O açaí mais <span className="font-bold text-white">cremoso e irresistível</span> de Pelotas!
           </p>
-          <Button
-            onClick={handleIfoodClick}
-            size="lg"
-            className="bg-destructive hover:bg-destructive/90 text-destructive-foreground shadow-lg hover:shadow-xl transition-all transform hover:scale-105 text-lg px-8 py-6"
-          >
-            <ShoppingBag className="mr-2 h-5 w-5" />
-            Peça no iFood
-          </Button>
+          <p className="text-lg md:text-xl mb-8 text-white/80 max-w-xl mx-auto">
+            ✨ Açaí puro da Amazônia • 🚀 Entrega rápida • 💜 Feito com amor
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <Button
+              onClick={handleIfoodClick}
+              size="lg"
+              className="bg-destructive hover:bg-destructive/90 text-destructive-foreground shadow-lg hover:shadow-xl transition-all transform hover:scale-105 text-lg px-8 py-6 w-full sm:w-auto"
+            >
+              <ShoppingBag className="mr-2 h-5 w-5" />
+              Peça Agora no iFood
+            </Button>
+            <div className="text-white/90 text-sm">
+              <p className="font-semibold">⚡ Promoção: Frete Grátis hoje!</p>
+            </div>
+          </div>
         </div>
 
         {/* Wave Divider */}
@@ -120,28 +132,67 @@ const Index = () => {
       {/* About Section */}
       <section className="py-20 px-4 bg-background">
         <div className="container mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div className="animate-fade-in">
+              <div className="inline-block mb-4 px-4 py-2 bg-primary/10 rounded-full">
+                <p className="text-primary font-semibold text-sm">🌟 A Melhor Açaíteria de Pelotas</p>
+              </div>
               <h2 className="text-4xl font-bold mb-6 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-                Açaí de Verdade
+                Açaí Puro, Cremoso e Irresistível
               </h2>
               <p className="text-lg text-muted-foreground mb-4">
-                Na MK Açaíteria, servimos açaí puro e cremoso, direto da
+                <span className="font-semibold text-foreground">Mais de 5.000 clientes satisfeitos</span> em Pelotas provam: 
+                nosso açaí é o mais cremoso da cidade! 💜
+              </p>
+              <p className="text-lg text-muted-foreground mb-4">
+                Servimos açaí <span className="font-semibold text-foreground">100% puro</span>, direto da
                 Amazônia para sua mesa. Cada tigela é preparada na hora, com
-                ingredientes frescos e selecionados.
+                ingredientes frescos, selecionados e de altíssima qualidade.
               </p>
-              <p className="text-lg text-muted-foreground">
-                Tradição, qualidade e sabor em cada colherada!
-              </p>
+              <div className="grid grid-cols-2 gap-4 mt-6">
+                <div className="bg-muted/50 p-4 rounded-lg">
+                  <p className="text-3xl font-bold text-primary mb-1">100%</p>
+                  <p className="text-sm text-muted-foreground">Açaí Puro</p>
+                </div>
+                <div className="bg-muted/50 p-4 rounded-lg">
+                  <p className="text-3xl font-bold text-primary mb-1">30min</p>
+                  <p className="text-sm text-muted-foreground">Entrega Rápida</p>
+                </div>
+              </div>
             </div>
             <div className="relative animate-scale-in">
               <img
                 src={acaiSizes}
-                alt="Açaí sizes"
+                alt="Variedade de tamanhos de açaí cremoso em Pelotas"
                 className="rounded-2xl shadow-2xl"
                 style={{ boxShadow: "var(--shadow-card)" }}
               />
               <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-gradient-to-br from-primary to-secondary rounded-full opacity-20 blur-2xl" />
+            </div>
+          </div>
+
+          {/* Texture Section */}
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative animate-scale-in order-2 md:order-1">
+              <img
+                src={acaiTexture}
+                alt="Textura cremosa do açaí"
+                className="rounded-2xl shadow-2xl"
+                style={{ boxShadow: "var(--shadow-card)" }}
+              />
+              <div className="absolute -top-4 -left-4 w-32 h-32 bg-gradient-to-br from-secondary to-primary rounded-full opacity-20 blur-2xl" />
+            </div>
+            <div className="animate-fade-in order-1 md:order-2">
+              <h3 className="text-3xl font-bold mb-4 text-foreground">
+                Textura Perfeita, Sabor Incomparável
+              </h3>
+              <p className="text-lg text-muted-foreground mb-4">
+                Nosso açaí tem a <span className="font-semibold text-foreground">cremosidade perfeita</span> - 
+                nem muito líquido, nem muito duro. Exatamente como deve ser!
+              </p>
+              <p className="text-lg text-muted-foreground">
+                Experimente e descubra por que somos a <span className="font-semibold text-foreground">açaíteria favorita de Pelotas</span>! 🏆
+              </p>
             </div>
           </div>
         </div>
@@ -150,23 +201,36 @@ const Index = () => {
       {/* Menu Section */}
       <section id="menu" className="py-20 px-4 bg-muted/30">
         <div className="container mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-            Cardápio
-          </h2>
-          <p className="text-center text-muted-foreground mb-12 text-lg">
-            Escolha o tamanho perfeito para você
-          </p>
+          <div className="text-center mb-12">
+            <div className="inline-block mb-4 px-6 py-2 bg-primary/10 rounded-full">
+              <p className="text-primary font-semibold">💰 Preços Especiais</p>
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+              Cardápio Completo
+            </h2>
+            <p className="text-center text-muted-foreground mb-2 text-lg">
+              Escolha o tamanho perfeito para você
+            </p>
+            <p className="text-center text-primary font-semibold text-sm">
+              ⚡ Peça agora e ganhe frete grátis na primeira compra!
+            </p>
+          </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
             {sizes.map((size, index) => (
               <Card
                 key={index}
-                className="animate-fade-in border-2 hover:border-primary transition-all transform hover:scale-105 hover:shadow-lg"
+                className="animate-fade-in border-2 hover:border-primary transition-all transform hover:scale-105 hover:shadow-lg relative overflow-hidden"
                 style={{
                   animationDelay: `${index * 0.1}s`,
                   boxShadow: "var(--shadow-card)",
                 }}
               >
+                {index === 1 && (
+                  <div className="absolute top-0 right-0 bg-destructive text-destructive-foreground px-3 py-1 text-xs font-bold rounded-bl-lg">
+                    MAIS VENDIDO
+                  </div>
+                )}
                 <CardContent className="p-6 text-center">
                   <h3 className="text-2xl font-bold mb-2 text-primary">
                     {size.name}
@@ -175,9 +239,14 @@ const Index = () => {
                   <p className="text-3xl font-bold mb-2 text-foreground">
                     {size.price}
                   </p>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-sm text-muted-foreground mb-3">
                     {size.toppings}
                   </p>
+                  <div className="mt-4 pt-4 border-t border-border">
+                    <p className="text-xs text-primary font-semibold">
+                      ⭐ Açaí cremoso incluso
+                    </p>
+                  </div>
                 </CardContent>
               </Card>
             ))}
@@ -218,12 +287,20 @@ const Index = () => {
       {/* Location Section */}
       <section id="location" className="py-20 px-4 bg-background">
         <div className="container mx-auto">
-          <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-            Onde Estamos
-          </h2>
-          <p className="text-center text-muted-foreground mb-12 text-lg">
-            Venha nos visitar!
-          </p>
+          <div className="text-center mb-12">
+            <div className="inline-block mb-4 px-6 py-2 bg-primary/10 rounded-full">
+              <p className="text-primary font-semibold">📍 Pelotas - RS</p>
+            </div>
+            <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+              Visite Nossa Açaíteria
+            </h2>
+            <p className="text-center text-muted-foreground mb-2 text-lg">
+              Estamos esperando você em Pelotas!
+            </p>
+            <p className="text-center text-primary font-semibold">
+              🚗 Estacionamento disponível • 🏪 Retire no balcão
+            </p>
+          </div>
 
           <div className="max-w-4xl mx-auto">
             <Card className="overflow-hidden" style={{ boxShadow: "var(--shadow-card)" }}>
@@ -244,10 +321,12 @@ const Index = () => {
                   <div className="flex items-start gap-3">
                     <MapPin className="h-6 w-6 flex-shrink-0 mt-1" />
                     <div>
-                      <p className="font-semibold mb-1">Endereço:</p>
+                      <p className="font-semibold mb-1">📍 MK Açaíteria - Pelotas/RS</p>
                       <p>Rua Exemplo, 123 - Centro</p>
-                      <p>São Paulo - SP</p>
-                      <p className="mt-2">Horário: Seg-Dom, 10h às 22h</p>
+                      <p>Pelotas - RS</p>
+                      <p className="mt-3 font-semibold">🕐 Horário de Funcionamento:</p>
+                      <p>Segunda a Domingo: 10h às 22h</p>
+                      <p className="mt-2 text-sm opacity-90">💜 Delivery disponível via iFood</p>
                     </div>
                   </div>
                 </div>
@@ -260,10 +339,18 @@ const Index = () => {
       {/* Footer */}
       <footer className="bg-primary text-primary-foreground py-12 px-4">
         <div className="container mx-auto text-center">
-          <h3 className="text-2xl font-bold mb-4">MK Açaíteria</h3>
-          <p className="mb-4">O melhor açaí da região</p>
+          <h3 className="text-2xl font-bold mb-2">MK Açaíteria Pelotas</h3>
+          <p className="mb-4 text-lg">🏆 O melhor açaí de Pelotas/RS</p>
+          <p className="mb-4 opacity-90">Açaí cremoso • Delivery rápido • Ingredientes de qualidade</p>
+          <div className="flex justify-center gap-4 mb-6 text-sm">
+            <span>📍 Pelotas - RS</span>
+            <span>•</span>
+            <span>📱 WhatsApp</span>
+            <span>•</span>
+            <span>🚚 iFood</span>
+          </div>
           <p className="text-sm opacity-80">
-            © 2025 MK Açaíteria. Todos os direitos reservados.
+            © 2025 MK Açaíteria Pelotas. Todos os direitos reservados.
           </p>
         </div>
       </footer>
